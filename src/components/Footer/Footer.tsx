@@ -3,7 +3,7 @@ import { HeartIcon } from "../../assets/svg/HeartIcon";
 
 const Footer = () => {
   return (
-    <footer className="bg-[#f6f5ec] border-t border-t-[#895d99] p-2 fixed bottom-0 right-0 left-0">
+    <footer className="bg-[#f6f5ec] border-t border-t-[#895d99] p-2 ">
       <div className=" grid grid-rows-1">
         <div className="flex flex-col ">
           <Link
@@ -44,7 +44,7 @@ const Footer = () => {
         <a href="" className=" flex gap-0.5 items-center">
           <div className="text-[12px] text-[#895d99] flex font-bold">
              <span className="me-0.5 tracking-wide">Made With </span> <HeartIcon />  <span className="ms-0.5 tracking-wide">India</span> 
-          </div>{" "}
+          </div>
         </a>
       </div>
     </footer>
