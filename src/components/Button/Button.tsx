@@ -7,9 +7,8 @@ interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
 const Button = ({ children, ...props }: ButtonProps) => {
   return (
     <button
-     
       className="bg-[#69dbac] rounded-3xl px-11 py-9 text-amber-50"
-       {...props}
+      {...props}
     >
       <span className="font-bold uppercase">{children}</span>
     </button>
