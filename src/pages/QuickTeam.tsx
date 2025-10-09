@@ -2,8 +2,10 @@ import { useState } from "react";
 import Button from "../components/Button/Button";
 import Footer from "../components/Footer/Footer";
 import Navbar from "../components/Navbar/Navbar";
+import { useNavigate } from "react-router-dom";
 
 const QuickTeam = () => {
+  const navigate = useNavigate()
   const [InputValue, setInputValue] = useState("");
   const [MembersList, setMembersList] = useState<string[]>([]);
   const handleOnChange = (e: React.ChangeEvent<HTMLInputElement>) => {
@@ -24,7 +26,7 @@ const QuickTeam = () => {
     setMembersList(MembersList.filter((_, i) => i !== index));
   };
   const handleSubmitButton = () => {
-    alert("submited");
+    navigate("/teams" , {state :{MembersList}})
   };
   return (
     <>
@@ -51,9 +53,11 @@ const QuickTeam = () => {
             >
               +
             </Button>
+            
             <Button
               onClick={handleSubmitButton}
-              className="bg-[#63b492] px-5 py-1 rounded-2xl ms-2 text-amber-50"
+              className={`bg-[#63b492] px-5 py-1 rounded-2xl ms-2 text-amber-50 disabled:opacity-50 `}
+              disabled={MembersList.length === 0}
             >
               ✔️
             </Button>
