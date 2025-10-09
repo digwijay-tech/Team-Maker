@@ -57,7 +57,7 @@ const QuickTeam = () => {
               {
                 MembersList.length===0 ?(
                   <tr >
-                    <td className="text-center pt-1 text-gray-400">No data found</td>
+                    <td className="text-center pt-1 text-gray-400">No Data Found</td>
                   </tr>
                 ):
               
