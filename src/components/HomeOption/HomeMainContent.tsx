@@ -10,10 +10,7 @@ const HomeMainContent = () => {
   return (
     <div className="bg-[#f6f5ec] flex w-full align-middle m-8 rounded-3xl p-3 flex-col gap-2.5">
       <Button onClick={() => navigate("quickteam")}> Quick Team</Button>
-      <Button onClick={() => alert("This Feature is Not Available Now")}>
-        {" "}
-        Random Select
-      </Button>
+      <Button onClick={() => alert("This Feature is Not Available Now")}>Custom Teams</Button>
       <Button onClick={handleToseCoin}> Tose a coin </Button>
     </div>
   );
